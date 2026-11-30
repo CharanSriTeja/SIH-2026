@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-29T08:37:41.487515+00:00",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-30T09:47:48.989516+00:00",
   "status": "COMPLETE",
   "completeness_pct": 100.0,
   "available_observations": 48,
@@ -16,7 +16,7 @@
   "valid_cells": 6411931,
   "nodata_pct": 66.65,
   "rainfall_min_mm": 0.0,
-  "rainfall_max_mm": 0.28,
+  "rainfall_max_mm": 0.0,
   "rainfall_mean_mm": 0.0,
   "accumulation_stats": {
     "processed_file_count": 48,
@@ -24,6 +24,6 @@
     "max_valid_obs_per_pixel": 48,
     "mean_valid_obs_per_pixel": 48.0
   },
-  "geotiff_path": "/home/runner/work/SIH-2026/SIH-2026/backend/data/processed/rainfall/rainfall_24h_20261128.tif",
-  "qc_report_path": "/home/runner/work/SIH-2026/SIH-2026/backend/data/processed/rainfall/rainfall_24h_20261128_qc.json"
+  "geotiff_path": "/home/runner/work/SIH-2026/SIH-2026/backend/data/processed/rainfall/rainfall_24h_20261129.tif",
+  "qc_report_path": "/home/runner/work/SIH-2026/SIH-2026/backend/data/processed/rainfall/rainfall_24h_20261129_qc.json"
 }
