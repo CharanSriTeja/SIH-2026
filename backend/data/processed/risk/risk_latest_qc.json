@@ -1,10 +1,10 @@
 {
   "status": "COMPLETE",
-  "date": "20261130",
-  "completed_at": "2026-12-01T17:19:35.833663+00:00",
-  "runtime_seconds": 176.41,
+  "date": "20261201",
+  "completed_at": "2026-12-02T22:42:25.205553+00:00",
+  "runtime_seconds": 211.96,
   "input_products": {
-    "rainfall": "rainfall_24h_20261130.tif",
+    "rainfall": "rainfall_24h_20261201.tif",
     "soil_moisture": "smap_soil_moisture_latest_ner.tif",
     "susceptibility": "modelA_NER_only_susceptibility_cog.tif"
   },
@@ -15,13 +15,13 @@
   },
   "risk_distribution": {
     "total_cells": 6354037,
-    "low_cells": 6354037,
-    "moderate_cells": 0,
+    "low_cells": 5938520,
+    "moderate_cells": 415517,
     "high_cells": 0,
     "critical_cells": 0,
-    "min_score": 0.0008,
-    "max_score": 0.2484,
-    "mean_score": 0.0619
+    "min_score": 0.0002,
+    "max_score": 0.2677,
+    "mean_score": 0.0738
   },
   "alerts_today": {
     "total_alert_cells": 0,
@@ -29,7 +29,7 @@
   },
   "artifacts": {
     "latest_risk_tif": "/home/runner/work/SIH-2026/SIH-2026/backend/data/processed/risk/landslide_risk_latest.tif",
-    "dated_risk_tif": "/home/runner/work/SIH-2026/SIH-2026/backend/data/processed/risk/landslide_risk_20261130.tif",
+    "dated_risk_tif": "/home/runner/work/SIH-2026/SIH-2026/backend/data/processed/risk/landslide_risk_20261201.tif",
     "alerts_json": "/home/runner/work/SIH-2026/SIH-2026/backend/data/processed/risk/risk_alerts_today.json"
   }
 }

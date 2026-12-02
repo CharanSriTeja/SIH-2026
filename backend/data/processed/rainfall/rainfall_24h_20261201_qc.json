@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-02T22:42:02.885160+00:00",
+  "status": "COMPLETE",
+  "completeness_pct": 93.75,
+  "available_observations": 45,
+  "expected_observations": 48,
+  "missing_observations_count": 3,
+  "missing_slots": [
+    "06:45",
+    "07:45",
+    "08:15"
+  ],
+  "has_inf": false,
+  "grid_dimensions": [
+    3921,
+    4904
+  ],
+  "total_cells": 19228584,
+  "valid_cells": 6411931,
+  "nodata_pct": 66.65,
+  "rainfall_min_mm": 0.0,
+  "rainfall_max_mm": 0.34,
+  "rainfall_mean_mm": 0.0,
+  "accumulation_stats": {
+    "processed_file_count": 45,
+    "min_valid_obs_per_pixel": 45,
+    "max_valid_obs_per_pixel": 45,
+    "mean_valid_obs_per_pixel": 45.0
+  },
+  "geotiff_path": "/home/runner/work/SIH-2026/SIH-2026/backend/data/processed/rainfall/rainfall_24h_20261201.tif",
+  "qc_report_path": "/home/runner/work/SIH-2026/SIH-2026/backend/data/processed/rainfall/rainfall_24h_20261201_qc.json"
+}
