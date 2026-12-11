@@ -4,32 +4,32 @@
   "product_id": "SPL3SMP_E",
   "product_version": "006",
   "raw_granules": [
-    "SMAP_L3_SM_P_E_20261209_R19240_001.h5"
+    "SMAP_L3_SM_P_E_20261210_R19240_001.h5"
   ],
-  "observation_date": "20261209",
-  "processed_at": "2026-12-10T15:17:43.849974+00:00",
+  "observation_date": "20261210",
+  "processed_at": "2026-12-11T16:20:53.245626+00:00",
   "ease_grid": {
     "crs": "EPSG:6933",
     "rows": 1624,
     "cols": 3856,
-    "am_valid_pixels": 280979,
-    "pm_valid_pixels": 234823,
-    "combined_valid_pixels": 426385
+    "am_valid_pixels": 212672,
+    "pm_valid_pixels": 280597,
+    "combined_valid_pixels": 422198
   },
   "ner_grid_200m": {
     "crs": "EPSG:4326",
     "height": 3921,
     "width": 4904,
     "valid_cells": 6411931,
-    "direct_observed_cells": 721354,
-    "interpolated_cells": 5690577,
-    "coverage_pct": 11.3,
-    "min_sm_cm3_per_cm3": 0.1039,
-    "max_sm_cm3_per_cm3": 0.4197,
-    "mean_sm_cm3_per_cm3": 0.2095,
-    "median_sm_cm3_per_cm3": 0.2092,
-    "p25_sm_cm3_per_cm3": 0.2092,
-    "p75_sm_cm3_per_cm3": 0.2092
+    "direct_observed_cells": 751015,
+    "interpolated_cells": 5660916,
+    "coverage_pct": 11.7,
+    "min_sm_cm3_per_cm3": 0.1067,
+    "max_sm_cm3_per_cm3": 0.4596,
+    "mean_sm_cm3_per_cm3": 0.2248,
+    "median_sm_cm3_per_cm3": 0.2249,
+    "p25_sm_cm3_per_cm3": 0.2249,
+    "p75_sm_cm3_per_cm3": 0.2249
   },
   "resolution_disclosure": {
     "native_satellite_resolution": "9 km (EASE-Grid 2.0)",
@@ -39,7 +39,7 @@
     "honesty_statement": "Soil moisture is derived from NASA SMAP Enhanced L3 ~9km radiometer observations and bilinearly interpolated onto the 200m analysis grid. The system does not claim native 200m satellite observation resolution."
   },
   "artifacts": {
-    "dated_geotiff": "/home/runner/work/SIH-2026/SIH-2026/backend/data/soil_moisture/processed/smap_soil_moisture_20261209_ner.tif",
+    "dated_geotiff": "/home/runner/work/SIH-2026/SIH-2026/backend/data/soil_moisture/processed/smap_soil_moisture_20261210_ner.tif",
     "latest_geotiff": "/home/runner/work/SIH-2026/SIH-2026/backend/data/soil_moisture/processed/smap_soil_moisture_latest_ner.tif"
   }
 }
