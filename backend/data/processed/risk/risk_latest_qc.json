@@ -1,10 +1,10 @@
 {
   "status": "COMPLETE",
-  "date": "20261218",
-  "completed_at": "2026-12-19T06:07:01.273780+00:00",
-  "runtime_seconds": 153.18,
+  "date": "20261219",
+  "completed_at": "2026-12-20T06:05:09.344939+00:00",
+  "runtime_seconds": 119.5,
   "input_products": {
-    "rainfall": "rainfall_24h_20261218.tif",
+    "rainfall": "rainfall_24h_20261219.tif",
     "soil_moisture": "smap_soil_moisture_latest_ner.tif",
     "susceptibility": "modelA_NER_only_susceptibility_cog.tif"
   },
@@ -15,8 +15,8 @@
   },
   "risk_distribution": {
     "total_cells": 6354037,
-    "low_cells": 5909420,
-    "moderate_cells": 444617,
+    "low_cells": 5908054,
+    "moderate_cells": 445983,
     "high_cells": 0,
     "critical_cells": 0,
     "min_score": 0.0002,
@@ -29,7 +29,7 @@
   },
   "artifacts": {
     "latest_risk_tif": "/home/runner/work/SIH-2026/SIH-2026/backend/data/processed/risk/landslide_risk_latest.tif",
-    "dated_risk_tif": "/home/runner/work/SIH-2026/SIH-2026/backend/data/processed/risk/landslide_risk_20261218.tif",
+    "dated_risk_tif": "/home/runner/work/SIH-2026/SIH-2026/backend/data/processed/risk/landslide_risk_20261219.tif",
     "alerts_json": "/home/runner/work/SIH-2026/SIH-2026/backend/data/processed/risk/risk_alerts_today.json"
   }
 }
